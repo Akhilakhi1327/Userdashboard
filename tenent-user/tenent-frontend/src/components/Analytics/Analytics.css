@@ -1,0 +1,67 @@
+.analytics-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.analytics-card {
+  padding: 20px;
+}
+
+.charts-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+  .charts-row {
+    gap: 24px;
+  }
+  
+  .analytics-card {
+    padding: 16px;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .charts-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chart-item {
+  display: flex;
+  flex-direction: column;
+  height: 280px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.chart-header h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.chart-period {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.chart-container {
+  flex: 1;
+  width: 100%;
+  min-height: 0; 
+}

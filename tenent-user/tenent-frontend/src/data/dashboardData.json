@@ -1,0 +1,252 @@
+{
+  "user": {
+    "name": "Revanth",
+    "avatar": "https://ui-avatars.com/api/?name=Revanth&background=random"
+  },
+  "currentDate": "Thursday, November 20, 2025",
+  "stats": [
+    {
+      "id": 1,
+      "label": "Total Learning Time",
+      "value": "124",
+      "unit": "hours",
+      "icon": "BookOpen"
+    },
+    {
+      "id": 2,
+      "label": "Earned Token",
+      "value": "18",
+      "subValue": "92% avg",
+      "icon": "FileText"
+    },
+    {
+      "id": 3,
+      "label": "Achievement Score",
+      "value": "856",
+      "subValue": "Level 12",
+      "icon": "TrendingUp"
+    },
+    {
+      "id": 4,
+      "label": "Points Earned",
+      "value": "2,340",
+      "subValue": "Top 15%",
+      "icon": "Award"
+    }
+  ],
+  "activeCourse": {
+    "title": "Advanced React Development & State Management",
+    "module": "Module 4 of 8: Advanced Hooks and Custom Hook Patterns",
+    "progress": 65,
+    "image": "/react.jpg"
+  },
+  "analytics": {
+    "weeklyActivity": [
+      { "day": "Mon", "hours": 2.5 },
+      { "day": "Tue", "hours": 3.2 },
+      { "day": "Wed", "hours": 1.8 },
+      { "day": "Thu", "hours": 4.2 },
+      { "day": "Fri", "hours": 2.8 },
+      { "day": "Sat", "hours": 3.5 },
+      { "day": "Sun", "hours": 2.1 }
+    ],
+    "courseProgress": [
+      { "category": "Web Dev", "completed": 12 },
+      { "category": "UI/UX", "completed": 8 },
+      { "category": "Data Sci", "completed": 16 },
+      { "category": "Marketing", "completed": 10 }
+    ]
+  },
+  "myCourses": {
+    "summary": {
+      "total": 65,
+      "data": [
+        { "name": "Completed", "value": 20, "color": "#2D5652" },
+        { "name": "In Progress", "value": 25, "color": "#5F9B92" },
+        { "name": "Not Started", "value": 7, "color": "#A8D5CA" },
+        { "name": "Expired", "value": 13, "color": "#E5F2E9" }
+      ]
+    },
+    "list": [
+      {
+        "id": 1,
+        "title": "Advanced React Development & State Management",
+        "date": "Nov 15, 2024 - Dec 20, 2024",
+        "progress": 85,
+        "image": "/react.jpg"
+      },
+      {
+        "id": 2,
+        "title": "UX Design Principles for Modern Applications",
+        "date": "Nov 15, 2024 - Dec 20, 2024",
+        "progress": 45,
+        "image": "/ux.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Machine Learning Fundamentals with Python",
+        "date": "Nov 15, 2024 - Dec 20, 2024",
+        "progress": 65,
+        "image": "/ml.jpg"
+      }
+    ]
+  },
+  "myExams": {
+    "summary": {
+      "total": 65,
+      "data": [
+        { "name": "Passed", "value": 20, "color": "#2D5652" },
+        { "name": "Pending", "value": 25, "color": "#5F9B92" },
+        { "name": "Failed", "value": 7, "color": "#A8D5CA" },
+        { "name": "Retake", "value": 13, "color": "#E5F2E9" }
+      ]
+    },
+    "list": [
+      {
+        "id": 1,
+        "title": "React Advanced Patterns - Final Assessment",
+        "time": "10:00 AM, Nov 24, 2024",
+        "status": "Passed"
+      },
+      {
+        "id": 2,
+        "title": "UX Design Certification Exam - Module 2",
+        "time": "2:00 PM, Nov 24, 2024",
+        "status": "Failed"
+      },
+      {
+        "id": 3,
+        "title": "Python Programming - Midterm Evaluation",
+        "time": "9:00 AM, Nov 23, 2024",
+        "status": "Pending"
+      }
+    ]
+  },
+  "skills": {
+    "data": [
+      { "subject": "Communication", "A": 120, "fullMark": 150 },
+      { "subject": "Leadership", "A": 98, "fullMark": 150 },
+      { "subject": "Technical", "A": 130, "fullMark": 150 },
+      { "subject": "Problem Solving", "A": 100, "fullMark": 150 },
+      { "subject": "Creativity", "A": 85, "fullMark": 150 }
+    ]
+  },
+  "certificates": {
+    "featured": {
+      "title": "React Development Professional",
+      "date": "Earned: Nov 15, 2024",
+      "icon": "Award"
+    },
+    "summary": {
+      "total": 65,
+      "data": [
+        { "name": "Completed", "value": 20, "color": "#2D5652" },
+        { "name": "In Progress", "value": 25, "color": "#5F9B92" },
+        { "name": "Not Started", "value": 7, "color": "#A8D5CA" },
+        { "name": "Expired", "value": 13, "color": "#E5F2E9" }
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": 1,
+      "title": "Introduction to AI & Machine Learning Workshop",
+      "date": "SAT 25",
+      "time": "10:00 AM - 4:00 PM, Saturday, Nov 25, 2024",
+      "organizer": "AI Learning Institute",
+      "image": "blue-bg"
+    },
+    {
+      "id": 2,
+      "title": "Introduction to AI & Machine Learning Workshop",
+      "date": "SAT 25",
+      "time": "10:00 AM - 4:00 PM, Saturday, Nov 25, 2024",
+      "organizer": "AI Learning Institute",
+      "image": "blue-bg"
+    },
+    {
+      "id": 3,
+      "title": "Introduction to AI & Machine Learning Workshop",
+      "date": "SAT 25",
+      "time": "10:00 AM - 4:00 PM, Saturday, Nov 25, 2024",
+      "organizer": "AI Learning Institute",
+      "image": "blue-bg"
+    },
+    {
+      "id": 4,
+      "title": "Introduction to AI & Machine Learning Workshop",
+      "date": "SAT 25",
+      "time": "10:00 AM - 4:00 PM, Saturday, Nov 25, 2024",
+      "organizer": "AI Learning Institute",
+      "image": "blue-bg"
+    },
+    {
+      "id": 5,
+      "title": "Introduction to AI & Machine Learning Workshop",
+      "date": "SAT 25",
+      "time": "10:00 AM - 4:00 PM, Saturday, Nov 25, 2024",
+      "organizer": "AI Learning Institute",
+      "image": "blue-bg"
+    }
+  ],
+  "recommendedCourses": [
+    {
+      "id": 1,
+      "title": "Advanced React Development & State Management",
+      "status": "Enrollment Open now",
+      "image": "/react.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Advanced UI/UX Design with Figma",
+      "status": "Enrollment Open now",
+      "image": "/ux.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Data Science & Analytics Professional Track",
+      "status": "Enrollment Open now",
+      "image": "/ml.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Digital Marketing & SEO Mastery",
+      "status": "Enrollment Open now",
+      "image": "/seo.jpg"
+    }
+  ],
+  "learningMaterials": [
+    {
+      "id": 1,
+      "type": "VIDEO",
+      "title": "Introduction to React Hooks and Context API",
+      "author": "Sarah Johnson",
+      "avatar": "/saraha.jpg",
+      "icon": "🎥"
+    },
+    {
+      "id": 2,
+      "type": "DOCUMENT",
+      "title": "Complete Guide to Modern CSS Grid Layouts",
+      "author": "Michael Chen",
+      "avatar": "/michael.jpg",
+      "icon": "📄"
+    },
+    {
+      "id": 3,
+      "type": "RESOURCE",
+      "title": "UI Design Patterns & Best Practices 2024",
+      "author": "Emily Rodriguez",
+      "avatar": "/emily.jpg",
+      "icon": "📚"
+    },
+    {
+      "id": 4,
+      "type": "FILE",
+      "title": "Python Data Analysis Tutorial with Pandas",
+      "author": "David Park",
+      "avatar": "/david.jpg",
+      "icon": "📄"
+    }
+  ]
+}

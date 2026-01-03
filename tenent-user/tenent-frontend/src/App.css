@@ -1,0 +1,134 @@
+:root {
+  --primary-dark: #1e3a3a;
+  --primary-light: #2d5c5c;
+  --secondary-bg: #f5f7fa;
+  --white: #ffffff;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --success: #4caf50;
+  --warning: #ff9800;
+  --danger: #f44336;
+  --pending: #e0b0ff;
+  --border-color: #e0e0e0;
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--secondary-bg);
+  color: var(--text-primary);
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.dashboard-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.col-half {
+  flex: 1;
+  min-width: 300px;
+}
+
+
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+  :root {
+    --sidebar-width: 220px;
+  }
+  
+  .dashboard-content {
+    padding: 16px;
+    gap: 16px;
+  }
+  
+  .row {
+    gap: 16px;
+  }
+}
+
+@media screen and (min-width: 1280px) and (max-width: 1365px) {
+  :root {
+    --sidebar-width: 240px;
+  }
+}
+
+@media screen and (min-width: 1366px) and (max-width: 1439px) {
+}
+
+@media screen and (min-width: 1440px) {
+  .dashboard-content {
+    max-width: 1600px;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .app-container {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+  
+  .main-content {
+    width: 100%;
+  }
+}
+
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.text-success { color: var(--success); }
+.text-danger { color: var(--danger); }
+.text-warning { color: var(--warning); }
+.text-pending { color: var(--pending); }
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
